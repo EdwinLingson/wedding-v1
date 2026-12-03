@@ -3,7 +3,7 @@ export const events = [
   {
     id: "madhuramveppu",
     name: "Madhuram Veppu (Bride's side)",
-    date: "Tuesday, 16 August 2027",
+    date: "Monday",
     time: "07:00 PM IST",
     venue: "The Garden Pavilion",
     mapUrl: "https://maps.google.com/?q=The+Garden+Pavilion",
